@@ -1,0 +1,65 @@
+﻿.features {
+  background: var(--background);
+  text-align: center;
+}
+
+.features__inner {
+  max-width: 80rem;
+  margin-inline: auto;
+  padding: clamp(3rem, 8vw, 7rem) clamp(1rem, 4vw, 3rem);
+}
+
+.features h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+
+.features__subtitle {
+  margin-top: 1rem;
+  font-size: clamp(1rem, 1.6vw, 1.125rem);
+}
+
+.features__cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(1rem, 2.5vw, 1.75rem);
+  margin-top: clamp(1.75rem, 4vw, 3rem);
+  text-align: left;
+}
+
+.features__card {
+  padding: clamp(1.25rem, 2.5vw, 1.75rem);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.features__icon {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  margin-bottom: 1rem;
+  border-radius: 0.75rem;
+  background: var(--mint);
+  color: var(--primary);
+}
+
+.features__card h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.125rem;
+}
+
+@media (max-width: 64rem) {
+  .features__cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 40rem) {
+  .features__cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

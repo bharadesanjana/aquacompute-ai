@@ -1,0 +1,99 @@
+﻿:root {
+  --primary: #123b2e;
+  --accent: #16a36a;
+  --mint: #a6e8c6;
+  --background: #f1f6f3;
+  --white: #ffffff;
+  --text-secondary: #526071;
+  --border: #e2eae5;
+
+  /* Tokens used by the existing component styles. */
+  --text-h: var(--primary);
+  --accent-bg: var(--background);
+  --accent-border: var(--accent);
+  --social-bg: var(--white);
+  --shadow: 0 4px 12px rgb(18 59 46 / 12%);
+
+  font-family: Inter, 'Segoe UI', system-ui, sans-serif;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  background-color: var(--background);
+  color-scheme: light;
+  scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+figure {
+  margin: 0;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--primary);
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+h2 {
+  font-size: clamp(1.25rem, 3vw, 1.5rem);
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+code,
+.counter {
+  font-family: ui-monospace, Consolas, monospace;
+  color: var(--primary);
+}
+
+code {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  background-color: var(--white);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    scroll-behavior: auto;
+  }
+}
